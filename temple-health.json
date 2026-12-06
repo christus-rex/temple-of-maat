@@ -23,12 +23,12 @@
   },
   "deployed_visual": {
     "status": "failure",
-    "commit": "023874f29afcdb34f04afa1435fb64aeaa5a7481",
-    "updated_at": "2026-09-04T19:07:51Z",
-    "run_url": "https://github.com/christus-rex/temple-of-maat/actions/runs/33909415285"
+    "commit": "48289689f9cf3a48cdf2d33734dd76603aef0632",
+    "updated_at": "2026-12-06T19:11:09Z",
+    "run_url": "https://github.com/christus-rex/temple-of-maat/actions/runs/47689513265"
   },
   "green_release": false,
-  "updated_at": "2026-12-06T19:08:54.359Z",
+  "updated_at": "2026-12-06T19:11:12.049Z",
   "green_release_commit": null,
   "connector": {
     "status": "success",
@@ -44,10 +44,10 @@
   },
   "live_smoke": {
     "status": "failure",
-    "commit": "023874f29afcdb34f04afa1435fb64aeaa5a7481",
-    "updated_at": "2026-09-04T19:07:51Z",
+    "commit": "48289689f9cf3a48cdf2d33734dd76603aef0632",
+    "updated_at": "2026-12-06T19:11:09Z",
     "context": "temple/live-smoke",
-    "run_url": "https://github.com/christus-rex/temple-of-maat/actions/runs/33909415285"
+    "run_url": "https://github.com/christus-rex/temple-of-maat/actions/runs/47689513265"
   },
   "last_successful_live_smoke": {
     "commit": "4be4162e09f0bb57e67d0ca0843d915e8323ec1e",
